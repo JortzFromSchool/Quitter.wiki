@@ -18,3 +18,5 @@ Welcome to the Quitter wiki!
 * Groups for Mutual Habit Accountability
 * Group Admins
 * Points / Trophies (user-uploaded images) for Group Competition
+
+
