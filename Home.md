@@ -1,22 +1,59 @@
 Welcome to the Quitter wiki!
 
-# Planned Features
+# Background & Overview
+Quitter is an app designed to help you monitor and adjust the frequency of your habits. In the typical use case, a Quitter user would pick or define a habit that they would like to either reinforce or mitigate and begin logging instances in which they engage in the habit. Assuming they are trying to quit the habit, the app would then provide data such as trend lines and average frequency of engagement, a "hold out until" time goal that would lower their average frequency time if met, and log achievements such as highest streak of non-engagement and biggest improvement in frequency. Assuming they are trying to reinforce the habit, the app would provide data such as trend lines, average frequency engagement, a "do by" goal that would improve their average frequency time if met, and log achievements such as highest daily streak and biggest improvement in frequency. Users would also be able to join groups with other users reinforcing or mitigating the same habits and see their achievements and stats in addition to their own.
 
+# Planned Features MVP
+
+## Deliverable
+### Users
 * User Auth
 * User Profile
-* Habits
-* Pre-Existing Tags and Custom Tags (labelling habits)
-* Habit Instance Logging
 * Graphed Frequency Data
 * Average Interval Between Habit Instances
 * Streaks
-* Smoking / Drinking Stats
+### Habits
+* Pre-Existing Tags and Custom Tags (labelling habits)
+### Logs
+* Instance of habit use data point
+### Groups
+* Admin Edit Access
+* View Group User's Stats
+
+## Bonus
 * Alerts
 * Friends
-* View Other User's Trends
 * Feed Showing Friend's Streaks
-* Groups for Mutual Habit Accountability
-* Group Admins
 * Points / Trophies (user-uploaded images) for Group Competition
+
+# Technologies & Challenges
+Quitter is built with the MERN stack (MongoDB, Express, React and Node).
+
+**Backend: Node, Express, MongoDB**
+
+Quitter's back-end HTTP API will be small as it is mostly limited to retrieving users and their habit data points (logs).
+
+**Frontend: React and D3 visualization library**
+
+The data will be cisaulized in a web application using the D3 library. The visualization will take the form of a point plot with a trend line and bar graphs.
+
+Technical Challenges:
+* Reading data points from MongoDB and organizing for display
+* Constructing visualization using D3
+
+# Group Members and Work Breakdown
+Jonathan Ortiz, George Tsimis, Neil Pandaya, Matteo Rossant
+
+**Weekend**
+* User Auth
+* Log and User Models
+* Frontend Setup
+
+**November 15**
+ 
+
+
+
+
 
 
