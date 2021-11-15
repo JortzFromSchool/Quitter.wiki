@@ -53,21 +53,25 @@ Jonathan Ortiz, George Tsimis, Neil Pandaya, Matteo Rossant
 * **Neil** - allow user to create a log / create page that shows plot of freq of logs vs time
 * **Jon** - Frontend Setup / Backend Flex
 * **George** - Backend CRUD for logs
+* **Matteo** - User Show Page Front End
 
 **November 16**
 * **Neil** -  algorithm calculating the user’s next allowed participation of habit for downward trend
 * **Jon** - Frontend Flex / Backend Flex
 * **George** - Backend user prof
+* **Matteo** - Groups Front end components
 
 **November 17**
 * **Neil** - friends + style
 * **Jon** - Frontend Flex / style
-* **George** - Backend 
+* **George** - Backend
+* **Matteo** - groups / Friends
 
 **November 18th**
 * **Neil** - style + heroku push
 * **Jon** - style + heroku push
 * **George** - Backend, style + heroku push
+* **Matteo** - Frontend, style + heroku push
 
 
 
