@@ -35,7 +35,7 @@ Quitter's back-end HTTP API will be small as it is mostly limited to retrieving 
 
 **Frontend: React and D3 visualization library**
 
-The data will be cisaulized in a web application using the D3 library. The visualization will take the form of a point plot with a trend line and bar graphs.
+The data will be visualized in a web application using the D3 library. The visualization will take the form of a point plot with a trend line and bar graphs.
 
 Technical Challenges:
 * Reading data points from MongoDB and organizing for display
@@ -52,18 +52,22 @@ Jonathan Ortiz, George Tsimis, Neil Pandaya, Matteo Rossant
 **November 15**
 * **Neil** - allow user to create a log / create page that shows plot of freq of logs vs time
 * **Jon** - Frontend Setup / Backend Flex
+* **George** - Backend CRUD for logs
 
 **November 16**
 * **Neil** -  algorithm calculating the user’s next allowed participation of habit for downward trend
 * **Jon** - Frontend Flex / Backend Flex
+* **George** - Backend user prof
 
 **November 17**
 * **Neil** - friends + style
 * **Jon** - Frontend Flex / style
+* **George** - Backend 
 
 **November 18th**
 * **Neil** - style + heroku push
 * **Jon** - style + heroku push
+* **George** - Backend, style + heroku push
 
 
 
