@@ -50,7 +50,16 @@ Jonathan Ortiz, George Tsimis, Neil Pandaya, Matteo Rossant
 * Frontend Setup
 
 **November 15**
- 
+* **Neil** - allow user to create a log / create page that shows plot of freq of logs vs time
+
+**November 16**
+* **Neil** -  algorithm calculating the user’s next allowed participation of habit for downward trend
+
+**November 17**
+* **Neil** - friends + style
+
+**November 18th**
+* **Neil** - style + heroku push
 
 
 
