@@ -55,11 +55,11 @@ Jonathan Ortiz, George Tsimis, Neil Pandaya, Matteo Rossant
 
 **November 16**
 * **Neil** -  algorithm calculating the user’s next allowed participation of habit for downward trend
-* **Jon** -
+* **Jon** - Frontend Flex / Backend Flex
 
 **November 17**
 * **Neil** - friends + style
-* **Jon** - style
+* **Jon** - Frontend Flex / style
 
 **November 18th**
 * **Neil** - style + heroku push
