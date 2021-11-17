@@ -1,4 +1,5 @@
 Welcome to the Quitter wiki!
+[Live Link to Quitter](https://quittr.herokuapp.com/)
 
 # Background & Overview
 Quitter is an app designed to help you monitor and adjust the frequency of your habits. In the typical use case, a Quitter user would pick or define a habit that they would like to either reinforce or mitigate and begin logging instances in which they engage in the habit. Assuming they are trying to quit the habit, the app would then provide data such as trend lines and average frequency of engagement, a "hold out until" time goal that would lower their average frequency time if met, and log achievements such as highest streak of non-engagement and biggest improvement in frequency. Assuming they are trying to reinforce the habit, the app would provide data such as trend lines, average frequency engagement, a "do by" goal that would improve their average frequency time if met, and log achievements such as highest daily streak and biggest improvement in frequency. Users would also be able to join groups with other users reinforcing or mitigating the same habits and see their achievements and stats in addition to their own.
