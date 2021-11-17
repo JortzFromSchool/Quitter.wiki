@@ -33,13 +33,13 @@ Quitter is built with the MERN stack (MongoDB, Express, React and Node).
 
 Quitter's back-end HTTP API will be small as it is mostly limited to retrieving users and their habit data points (logs).
 
-**Frontend: React and D3 visualization library**
+**Frontend: React and [Plotly](https://plotly.com/javascript/react/)**
 
 The data will be visualized in a web application using the D3 library. The visualization will take the form of a point plot with a trend line and bar graphs.
 
 Technical Challenges:
 * Reading data points from MongoDB and organizing for display
-* Constructing visualization using D3
+* Constructing visualization
 
 # Group Members and Work Breakdown
 Jonathan Ortiz, George Tsimis, Neil Pandaya, Matteo Rossant
